@@ -1,3 +1,0 @@
-# command: npx eslint . --ext .ts,.tsx --max-warnings=0
-# exit code: 0
-
